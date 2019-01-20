@@ -1,4 +1,4 @@
 Welcome to the purdueCSwiki wiki!
-* Contribution
+* Contribution Process
 * Table Of Contents
 *
