@@ -1,0 +1,1 @@
+This is a page dedicated to an overview of the active CS clubs on campus
